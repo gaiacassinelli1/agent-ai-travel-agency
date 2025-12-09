@@ -298,7 +298,7 @@ curl http://localhost:5000/api/health
 ## 📞 Supporto
 
 Per domande o problemi:
-- 📖 Controlla la documentazione in `document/`
+- 📖 Controlla la documentazione in `documentation/`
 - 🧪 Esegui i test in `test/`
 - 💬 Apri un issue su GitHub
 
@@ -311,6 +311,7 @@ Per domande o problemi:
 - [Barbara Geroli](https://github.com/BarbaraGeroli)
 - [Sharon Burgo](https://github.com/sharonburg)
 - [Mattia Stefanizzi](https://github.com/luxmattiastef)
+
 
 
 
